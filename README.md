@@ -4,6 +4,12 @@
 
 I build Chinese-language tools for learning embedded systems. My projects pair guided troubleshooting with interactive ESP32 experiments.
 
+### [STM32 汽车仪表盘实验课 · Digital Dashboard](https://github.com/Fong315/automotive-digital-dashboard)
+
+从一帧 CAN 数据追到转速指针。可以先读接收函数，再对照发送端和 LVGL 界面，看看一个数值怎样变成一次刷新。
+
+Explore 34 Keil projects for STM32F103. The [project inventory](https://github.com/Fong315/automotive-digital-dashboard/blob/main/PROJECTS.txt) lists dependencies omitted from the public edition.
+
 ### 在线工具 · Browser tools
 
 无需安装，数据在浏览器本地处理。两个项目都采用 MIT 许可。
