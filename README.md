@@ -4,6 +4,12 @@
 
 I build Chinese-language tools for learning embedded systems. My projects pair guided troubleshooting with interactive ESP32 experiments.
 
+### [51 单片机实验课 · 8051 MCU Lab](https://github.com/Fong315/8051-mcu-lab)
+
+从两盏 LED 开始，试试串口回环，再用一个字节调节风扇档位。30 个 AT89C52 工程保留了原课程的学习顺序。
+
+Explore GPIO, UART, ESP8266, sensors and motor control with Keil C51. Start with the [LED lesson](https://github.com/Fong315/8051-mcu-lab/tree/main/2LED) and see the setup guide for local dependencies.
+
 ### [STM32 汽车仪表盘实验课 · Digital Dashboard](https://github.com/Fong315/automotive-digital-dashboard)
 
 从一帧 CAN 数据追到转速指针。可以先读接收函数，再对照发送端和 LVGL 界面，看看一个数值怎样变成一次刷新。
