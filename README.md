@@ -1,0 +1,21 @@
+# Fong315 · 峰哥
+
+我做中文嵌入式教学工具。学单片机时，我喜欢把一个大问题拆到能在板子上看到结果的那一步。
+
+I build Chinese-language tools for learning embedded systems. My projects pair guided troubleshooting with interactive ESP32 experiments.
+
+### [Embedded Skills · 单片机答疑助手](https://github.com/Fong315/fengge-embedded-skills)
+
+有开发板，卡在某一步？告诉助手你的板型、代码和看到的现象。例如，串口显示 Wi-Fi 已连接，电脑端却收不到 MQTT 消息。让它一次给出一个检查步骤，等你反馈再继续。
+
+I maintain the teaching guide, Python packaging scripts and validation checks for a portable agent skill, a WorkBuddy package and a standalone chat guide.
+
+[安装指南](https://fong315.github.io/fengge-embedded-skills/installation.html) · [Examples](https://fong315.github.io/fengge-embedded-skills/examples.html) · [Contribute](https://github.com/Fong315/fengge-embedded-skills/blob/main/CONTRIBUTING.md)
+
+### [Micro Lab · ESP32 交互实验室](https://fong315.github.io/esp32-micro-lab/)
+
+还没有开发板？先在浏览器里转动 3D 模型，找到板载 LED，再试着跑通第一个点灯实验。
+
+Explore an ESP32-S3 board and 21 simulated lessons in the browser, from LED control to camera projects.
+
+[打开实验室](https://fong315.github.io/esp32-micro-lab/) · [Source code](https://github.com/Fong315/esp32-micro-lab)
