@@ -4,6 +4,15 @@
 
 I build Chinese-language tools for learning embedded systems. My projects pair guided troubleshooting with interactive ESP32 experiments.
 
+### 在线工具 · Browser tools
+
+无需安装，数据在浏览器本地处理。两个项目都采用 MIT 许可。
+
+| 想解决的问题 | 在线使用 | 源码与测试 |
+| --- | --- | --- |
+| ESP32 已发布消息，为什么订阅规则匹配不上？ | [逐层检查 MQTT 主题](https://fong315.github.io/mqtt-topic-lab/) | [MQTT Topic Lab](https://github.com/Fong315/mqtt-topic-lab) |
+| 温度有没有突变？哪几行采样丢了？ | [粘贴串口日志，绘图并导出 CSV](https://fong315.github.io/serial-log-plotter/) | [Serial Log Plotter](https://github.com/Fong315/serial-log-plotter) |
+
 ### [Embedded Skills · 单片机答疑助手](https://github.com/Fong315/fengge-embedded-skills)
 
 有开发板，卡在某一步？告诉助手你的板型、代码和看到的现象。例如，串口显示 Wi-Fi 已连接，电脑端却收不到 MQTT 消息。让它一次给出一个检查步骤，等你反馈再继续。
